@@ -2,4 +2,4 @@
 
 Portfolio site: https://andreweshak.github.io
 
-Previous version: https://andreweshak.github.io/v1/
+Career Skyline (3D version): https://andreweshak.github.io/skyline/
